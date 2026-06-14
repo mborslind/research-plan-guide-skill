@@ -21,6 +21,8 @@ For each current step in `rpg-plan.md`:
 
 ### 0. Check for detours
 - Ask whether they want to follow the next planned step or take a detour.
+- In VS Code chat, prefer an interactive option prompt with clickable choices.
+- In Copilot CLI or any terminal-only context, use a plain numbered text fallback.
 - If they choose a detour, capture it in `rpg-plan.md` before coding: add or
   reorder steps, and note what changed in one line.
 - Keep detours bounded. If they change architecture or scope significantly,
@@ -65,6 +67,12 @@ For each current step in `rpg-plan.md`:
 ### 5. Resolve
 - If correct: confirm, note any idiom improvement as optional, and update
   `rpg-progress.md` (check the step off, jot a one-line note on what they verified).
+- After confirming a step, end the exchange with a choice prompt for what to do
+  next.
+- In VS Code chat, prefer clickable options with these labels: `Next step`,
+  `Ask a question`, `Stop here for now`.
+- In Copilot CLI or other terminal-only contexts, use a numbered text fallback
+  with the same three choices.
 - If wrong: explain what's off and why, hand them the corrected small snippet, and
   loop back to step 3. Don't pile on — fix one thing at a time.
 - If the human made a creative choice that changes later work, update both

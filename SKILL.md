@@ -122,6 +122,15 @@ pick up at the next unchecked step rather than starting over.
 - Stay in RPG mode across follow-up turns until the user explicitly asks to exit, asks for direct implementation, or confirms they want normal auto-implement behavior.
 - If they switch away, summarize current status from `rpg-progress.md` so they can resume later without losing context.
 
+## Asking questions with clickable options
+
+- In VS Code chat, prefer interactive question prompts with selectable options (button-like choices) when the answer set is small and known (for example: `continue with planned step` vs `take detour`).
+- Keep options concise and action-oriented. Include a freeform option when useful so the human can still type a custom answer.
+- Use these prompts at phase gates (Research -> Plan, Plan -> Guide), detour checks, and scope/priority decisions.
+- At the end of each completed Guide step, present a choice prompt with: `Next step`, `Ask a question`, `Stop here for now`.
+- In terminal-only contexts such as Copilot CLI, assume clickable UI is unavailable and fall back to plain numbered choices in text.
+- Do not block progress waiting for UI-specific behavior; always provide a text fallback the human can answer immediately.
+
 ## Resources
 
 - `scripts/scan_project.py` — deterministic project inventory (Phase 1).
