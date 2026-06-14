@@ -13,7 +13,8 @@ Agent guidance for maintaining the RPG skill in this repository.
 ## Core behavior to preserve
 
 - Keep the keyboard rule intact: in Guide mode, the human makes file edits.
-- Preserve the phase order and gates: Research -> Plan -> Guide, with a stop for confirmation between phases.
+- Preserve the phase order and gates: Research -> Plan -> Guide as the default, with a stop for confirmation between phases.
+- Allow explicit mini-replanning during Guide when the human makes intentional creative pivots; keep plan/progress files updated.
 - Keep verification conversational (human runs checks, agent interprets results).
 - Separate correctness feedback from idiom feedback when guiding.
 

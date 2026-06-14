@@ -14,7 +14,17 @@ learn by doing.
 
 ## The per-step loop
 
-For each step in `rpg-plan.md`, in order:
+Use `rpg-plan.md` as the default sequence. The human can still make intentional
+creative choices; when they do, run a quick replan checkpoint and continue.
+
+For each current step in `rpg-plan.md`:
+
+### 0. Check for detours
+- Ask whether they want to follow the next planned step or take a detour.
+- If they choose a detour, capture it in `rpg-plan.md` before coding: add or
+  reorder steps, and note what changed in one line.
+- Keep detours bounded. If they change architecture or scope significantly,
+  pause and do a short Plan refresh before continuing Guide.
 
 ### 1. Frame the step
 - State the goal in one or two sentences and *why* it matters in this codebase.
@@ -57,12 +67,16 @@ For each step in `rpg-plan.md`, in order:
   `rpg-progress.md` (check the step off, jot a one-line note on what they verified).
 - If wrong: explain what's off and why, hand them the corrected small snippet, and
   loop back to step 3. Don't pile on — fix one thing at a time.
+- If the human made a creative choice that changes later work, update both
+  `rpg-plan.md` and `rpg-progress.md` before moving on so resume stays reliable.
 
 ## Pacing
 
 - One step per exchange. Don't batch steps or race ahead.
 - If the human is breezing through, you can make steps slightly larger; if they're
   struggling, split further. Adjust to them.
+- It's fine to reorder upcoming steps if the human asks. Confirm the new order
+  out loud, then mirror it in `rpg-plan.md`.
 - Periodically tie back to the plan: "that finishes section 2 of the plan; next is
   wiring the route."
 

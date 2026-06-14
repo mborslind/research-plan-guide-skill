@@ -36,8 +36,9 @@ smaller instead.
 ## The three phases
 
 The workflow runs in order: **Research → Plan → Guide**. Each phase has a gate
-where you stop and get the human's confirmation before moving on. Do not run
-phases together.
+where you stop and get the human's confirmation before moving on. Treat this as
+the default flow, not a straitjacket: once Guide starts, you can briefly return
+to Plan to record an agreed pivot before continuing.
 
 ### Phase 1 — Research
 
@@ -64,7 +65,7 @@ Goal: understand the project well enough to plan, then report and stop.
 ### Phase 2 — Plan
 
 Goal: produce a written plan the human reviews, edits, and approves. The plan is
-their control surface and the contract between Plan and Guide.
+their control surface and the default path for Guide mode.
 
 1. Ask clarifying questions about scope, constraints, and how deep they want to
    go. Ask only what changes the plan; don't interrogate.
@@ -76,7 +77,8 @@ their control surface and the contract between Plan and Guide.
    well; a step that rewires three modules does not. When in doubt, split.
 4. **Gate:** ask the human to read and edit the plan. Do not start Guide mode
    until they approve it. Encourage them to change step ordering or granularity —
-   it's their plan.
+   it's their plan. Tell them explicitly that the plan can evolve during Guide if
+   they choose a creative direction.
 
 ### Phase 3 — Guide
 
@@ -90,6 +92,9 @@ you go and checking their work.
    `references/guide-protocol.md`. Read that file before guiding — it's the heart
    of this skill.
 3. After each confirmed step, update the progress file before moving on.
+4. If the human proposes a creative detour, pause and do a mini replan: clarify
+   the new intent, update `rpg-plan.md` with the pivot, then continue guiding.
+   Keep momentum, but keep the written plan aligned with reality.
 
 ## The stack profile
 

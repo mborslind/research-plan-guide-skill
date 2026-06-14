@@ -13,5 +13,8 @@ Last session: <date> — <one line on where you stopped>
 ## Notes & gotchas
 - <things learned along the way, idiom notes worth remembering, snags hit>
 
+## Plan updates during Guide
+- <date>: <what changed in rpg-plan.md and why>
+
 ## Idiom improvements deferred
 - <optional "works but not idiomatic" items you chose to skip — revisit later>
