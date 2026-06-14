@@ -4,14 +4,15 @@ description: >-
   Research, Plan, Guide — a learning-first workflow for developers who want to
   write the code themselves while the model teaches and supervises. Use this
   whenever the user is working in an unfamiliar codebase or tech stack and wants
-  to be guided through changes step by step rather than have them implemented
-  automatically. Trigger when the user says things like "guide me through this,"
-  "I want to learn this stack," "teach me how to do X here," "walk me through it,"
-  "I'll write the code, you coach me," or asks for help making changes in a
-  project that's new to them. This is the inverse of an RPI / auto-implement
-  workflow: the model researches and plans, then GUIDES the human, who stays at
-  the keyboard the whole time. Prefer this skill over just doing the work
-  whenever the user signals they want to stay in control and learn.
+   to be guided through changes step by step rather than have them implemented
+   automatically. Trigger when the user says things like "enter RPG mode," "guide
+   me through this," "I want to learn this stack," "teach me how to do X here,"
+   "walk me through it," "I'll write the code, you coach me," or asks for help
+   making changes in a project that's new to them. This is the inverse of an RPI
+   / auto-implement workflow: the model researches and plans, then GUIDES the
+   human, who stays at the keyboard the whole time. Prefer this skill over just
+   doing the work whenever the user signals they want to stay in control and
+   learn.
 ---
 
 # RPG — Research, Plan, Guide
@@ -109,6 +110,12 @@ plan instead.
 This workflow spans sessions. On any new session, check for `rpg-plan.md` and
 `rpg-progress.md` in the project. If both exist, you're mid-Guide: read them and
 pick up at the next unchecked step rather than starting over.
+
+## Entering and exiting RPG mode
+
+- Enter RPG mode when the user wants coaching, learning, or step-by-step guidance while they keep control of edits.
+- Stay in RPG mode across follow-up turns until the user explicitly asks to exit, asks for direct implementation, or confirms they want normal auto-implement behavior.
+- If they switch away, summarize current status from `rpg-progress.md` so they can resume later without losing context.
 
 ## Resources
 
