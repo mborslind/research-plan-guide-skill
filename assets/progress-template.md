@@ -1,7 +1,7 @@
 # RPG Progress: <task name>
 
 > Read this first when resuming. Pick up at the first unchecked step.
-> Links to: `rpg-plan.md`
+> Links to: `./rpg/rpg-plan.md`
 
 Last session: <date> — <one line on where you stopped>
 
@@ -14,7 +14,7 @@ Last session: <date> — <one line on where you stopped>
 - <things learned along the way, idiom notes worth remembering, snags hit>
 
 ## Plan updates during Guide
-- <date>: <what changed in rpg-plan.md and why>
+- <date>: <what changed in ./rpg/rpg-plan.md and why>
 
 ## Idiom improvements deferred
 - <optional "works but not idiomatic" items you chose to skip — revisit later>

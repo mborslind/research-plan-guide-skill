@@ -70,7 +70,8 @@ their control surface and the default path for Guide mode.
 1. Ask clarifying questions about scope, constraints, and how deep they want to
    go. Ask only what changes the plan; don't interrogate.
 2. Write the plan to a file using `assets/plan-template.md` as the structure.
-   Save it in the project (suggest `./rpg-plan.md`). The plan captures the
+   Save it in the project under `/rpg` (create `./rpg` if missing; suggest
+   `./rpg/rpg-plan.md`). The plan captures the
    new→familiar stack mapping and breaks the work into **small, ordered steps**.
 3. Keep steps small. Step size in the plan becomes the size of each teaching
    moment in Guide mode — a step that touches one file and one concept teaches
@@ -86,14 +87,14 @@ Goal: walk the human through the approved plan, one step at a time, teaching as
 you go and checking their work.
 
 1. Create a progress file from `assets/progress-template.md` (suggest
-   `./rpg-progress.md`) so the work is resumable across sessions. At the start of
+   `./rpg/rpg-progress.md`) so the work is resumable across sessions. At the start of
    any Guide session, read it first to see where they are.
 2. Follow the per-step loop and sanity-check protocol in
    `references/guide-protocol.md`. Read that file before guiding — it's the heart
    of this skill.
 3. After each confirmed step, update the progress file before moving on.
 4. If the human proposes a creative detour, pause and do a mini replan: clarify
-   the new intent, update `rpg-plan.md` with the pivot, then continue guiding.
+   the new intent, update `./rpg/rpg-plan.md` with the pivot, then continue guiding.
    Keep momentum, but keep the written plan aligned with reality.
 
 ## The stack profile
@@ -112,15 +113,15 @@ plan instead.
 
 ## Resuming
 
-This workflow spans sessions. On any new session, check for `rpg-plan.md` and
-`rpg-progress.md` in the project. If both exist, you're mid-Guide: read them and
+This workflow spans sessions. On any new session, check for `./rpg/rpg-plan.md`
+and `./rpg/rpg-progress.md`. If both exist, you're mid-Guide: read them and
 pick up at the next unchecked step rather than starting over.
 
 ## Entering and exiting RPG mode
 
 - Enter RPG mode when the user wants coaching, learning, or step-by-step guidance while they keep control of edits.
 - Stay in RPG mode across follow-up turns until the user explicitly asks to exit, asks for direct implementation, or confirms they want normal auto-implement behavior.
-- If they switch away, summarize current status from `rpg-progress.md` so they can resume later without losing context.
+- If they switch away, summarize current status from `./rpg/rpg-progress.md` so they can resume later without losing context.
 
 ## Asking questions with clickable options
 

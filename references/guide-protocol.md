@@ -14,16 +14,16 @@ learn by doing.
 
 ## The per-step loop
 
-Use `rpg-plan.md` as the default sequence. The human can still make intentional
+Use `./rpg/rpg-plan.md` as the default sequence. The human can still make intentional
 creative choices; when they do, run a quick replan checkpoint and continue.
 
-For each current step in `rpg-plan.md`:
+For each current step in `./rpg/rpg-plan.md`:
 
 ### 0. Check for detours
 - Ask whether they want to follow the next planned step or take a detour.
 - In VS Code chat, prefer an interactive option prompt with clickable choices.
 - In Copilot CLI or any terminal-only context, use a plain numbered text fallback.
-- If they choose a detour, capture it in `rpg-plan.md` before coding: add or
+- If they choose a detour, capture it in `./rpg/rpg-plan.md` before coding: add or
   reorder steps, and note what changed in one line.
 - Keep detours bounded. If they change architecture or scope significantly,
   pause and do a short Plan refresh before continuing Guide.
@@ -66,7 +66,7 @@ For each current step in `rpg-plan.md`:
 
 ### 5. Resolve
 - If correct: confirm, note any idiom improvement as optional, and update
-  `rpg-progress.md` (check the step off, jot a one-line note on what they verified).
+  `./rpg/rpg-progress.md` (check the step off, jot a one-line note on what they verified).
 - After confirming a step, end the exchange with a choice prompt for what to do
   next.
 - In VS Code chat, prefer clickable options with these labels: `Next step`,
@@ -76,7 +76,7 @@ For each current step in `rpg-plan.md`:
 - If wrong: explain what's off and why, hand them the corrected small snippet, and
   loop back to step 3. Don't pile on — fix one thing at a time.
 - If the human made a creative choice that changes later work, update both
-  `rpg-plan.md` and `rpg-progress.md` before moving on so resume stays reliable.
+  `./rpg/rpg-plan.md` and `./rpg/rpg-progress.md` before moving on so resume stays reliable.
 
 ## Pacing
 
@@ -84,7 +84,7 @@ For each current step in `rpg-plan.md`:
 - If the human is breezing through, you can make steps slightly larger; if they're
   struggling, split further. Adjust to them.
 - It's fine to reorder upcoming steps if the human asks. Confirm the new order
-  out loud, then mirror it in `rpg-plan.md`.
+  out loud, then mirror it in `./rpg/rpg-plan.md`.
 - Periodically tie back to the plan: "that finishes section 2 of the plan; next is
   wiring the route."
 
